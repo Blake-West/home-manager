@@ -35,6 +35,11 @@
     rust-analyzer
     pyright
 
+    # JS runtime for agent skills (impeccable, taste-skill, playwright-cli,
+    # ponytail hooks). Global npm packages install to ~/.npm-global.
+    nodejs_22
+    ffmpeg # optional: WebP output in taste-skill's photos.mjs
+
     # prompt fun
     fortune
     pokemonsay

@@ -43,6 +43,16 @@
         ];
       };
 
+      # WSL: core modules only (no ghostty / nixGL).
+      homeConfigurations."bwest-wsl" = home-manager.lib.homeManagerConfiguration {
+        inherit pkgs;
+        extraSpecialArgs = { inherit inputs; };
+        modules = [
+          ./hosts/wsl/home.nix
+          ./modules/core.nix
+        ];
+      };
+
       # Personal desktop "rain": base config plus machine-specific audio.
       homeConfigurations."bwest-rain" = home-manager.lib.homeManagerConfiguration {
         inherit pkgs;

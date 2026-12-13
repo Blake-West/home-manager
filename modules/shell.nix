@@ -85,9 +85,13 @@
   home.sessionVariables = {
     EDITOR = "nvim";
     CDPATH = ".:$HOME/Code";
+    NPM_CONFIG_PREFIX = "$HOME/.npm-global";
   };
 
-  home.sessionPath = [ "$HOME/.local/bin" ];
+  home.sessionPath = [
+    "$HOME/.local/bin"
+    "$HOME/.npm-global/bin"
+  ];
 
   programs.readline = {
     enable = true;
